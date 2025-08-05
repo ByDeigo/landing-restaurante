@@ -1,0 +1,287 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.page-header {
+    padding: 1rem;
+}
+
+.main-content {
+    position: relative;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 60vh;
+}
+
+.main-content h1 {
+    font-size: 4rem;
+}
+
+.main-content .slogan {
+    font-size: 1.5rem;
+}
+
+.main-content .callToAction-btn {
+    width: 10rem;
+    padding: 0.8rem 1.4rem;
+    border: none;
+    border-radius: 0.2rem;
+    font-weight: bolder;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.main-content img {
+    position: absolute;
+    z-index: -10;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(90%);
+    mask-image: linear-gradient(transparent, black 90%, transparent);
+}
+
+.subtitle {
+    padding: 0.8rem;
+    width: 100%;
+    margin-top: 2rem;
+    text-align: center;
+}
+
+.main-dishes {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.dish-card {
+    background-color: #3e3e3e;
+    color: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    width: 20rem;
+}
+
+.dish-image {
+    width: 100%;
+    height: 8rem;
+    object-fit: cover;
+}
+
+.dish-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.about-us {
+    display: flex;
+    justify-content: space-between;
+    padding: 4em;
+    height: 25rem;
+    gap: 1rem;
+}
+
+.about-text {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.about-text h2 {
+    font-size: 2rem;
+}
+
+.about-text p {
+    font-size: 1.4rem;
+    max-width: 90%;
+}
+
+.about-image {
+    width: 40rem;
+    object-fit: cover;
+    mask-image: linear-gradient(black 80%, transparent);
+}
+
+.reviews {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.reviews h2 {
+    display: flex;
+    text-align: center;
+    font-size: 2rem;
+}
+
+.review-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    gap: 1rem;
+    background-color: #2d2d2d;
+    padding: 0.8rem;
+    width: 15rem;
+    height: 12rem;
+    border-radius: 0.5rem;
+}
+
+.review-card::after {
+    content: "";
+    position: absolute;
+    top: 0.5rem;
+    left: 0.6rem;
+    width: 100%;
+    height: 100%;
+    background-color: #545454;
+    z-index: -10;
+    border-radius: 0.5rem;
+}
+
+.footer {
+    display: flex;
+    gap: 1rem;
+    height: 18rem;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #f5f5f5;
+    color: #000000;
+}
+
+.footer h2 {
+    font-size: 2rem;
+}
+
+.footer h3 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 1rem;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+.time-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.social-section {
+    gap: 1.2rem;
+}
+
+.footer-section {
+    width: 33.3%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.location-section {
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.location-info {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 4rem;
+    gap: 1rem;
+    margin-bottom: 4rem;
+}
+
+.location-data {
+    background-color: #323232;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    width: 50%;
+    padding: 2rem;
+    border-radius: 0.8rem;
+    position: relative;
+}
+
+.location-data::after {
+    content: "";
+    width: 100%;
+    height: 100%;
+    background-color: #545454;
+    position: absolute;
+    right: -0.8rem;
+    bottom: -0.8rem;
+    z-index: -10;
+    border-radius: 0.8rem;
+}
+
+.location-data p {
+    font-size: 1.2rem;
+}
+
+.location-data p:last-child {
+    font-size: 1.6rem;
+    text-decoration: underline;
+}
+
+.location-images {
+    width: 50%;
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+.location-images img {
+    width: 20rem;
+}
+
+.location-image {
+    position: absolute;
+    right: 0;
+    top: -2rem;
+    z-index: 20;
+}
+
+.restaurant-image {
+    position: relative;
+}

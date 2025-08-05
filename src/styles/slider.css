@@ -1,0 +1,27 @@
+.slider {
+    width: 100%;
+    height: auto;
+    margin: auto;
+    overflow: hidden;
+    margin-bottom: 2rem;
+}
+
+.slider .slide-track {
+    display: flex;
+    padding: 1rem;
+    gap: 2rem;
+    animation: scroll 40s linear infinite;
+    -webkit-animation: scroll 40s linear infinite;
+    width: calc(15rem * 14);
+}
+
+@keyframes scroll {
+    0% {
+        -webkit-transform: translateX(0);
+        transform: translateX(0);
+    }
+    100% {
+        -webkit-transform: translateX(calc(-15rem * 7));
+        transform: translateX(calc(-15rem * 7));
+    }
+}

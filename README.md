@@ -11,6 +11,8 @@ Landing page moderna para un restaurante ficticio especializado en carnes a la p
 -   Diseño responsive
 -   Interfaz visual con imágenes llamativas
 -   Navegación fluida dentro de la misma página
--   HTML y CSS puros (o con Tailwind si lo usaste)
+-   HTML y CSS puros
 
-## 📂 Estructura del Proyecto
+## 📸 Vista previa
+
+![Vista previa](BrasaViva.png)
